@@ -2,6 +2,8 @@
 
 **Play music by moving your arm.** WristTheremin turns a Wear OS watch into a theremin: raise your hand for a higher note, turn your wrist to play louder, and the crown picks a scale so every movement stays in tune. Sound comes out of the watch speaker.
 
+[**⬇ Download APK**](https://github.com/iachimciucprojects-netizen/WristTheremin/releases/latest/download/WristTheremin-0.1.0.apk) · [**Install**](#install) · [**Report an issue**](https://github.com/iachimciucprojects-netizen/WristTheremin/issues/new)
+
 <p align="center">
   <img src="assets/screens.png" width="900" alt="Silent with the hint, a low E4 with the hand down, a high A5 with the hand up, on a TicWatch Pro 5">
 </p>
@@ -28,6 +30,16 @@ From the same family as [WristEyes](https://github.com/iachimciucprojects-netize
 - `MainActivity.kt` reads the gravity sensor. The forearm's elevation sets the pitch and the wrist's roll sets the volume.
 - `Music.kt` holds the scales and snaps the pitch with a little hysteresis, so a trembling hand doesn't flutter between two notes.
 - `ThereminView.kt` draws the round face.
+
+## Install
+
+**Easiest:** [download WristTheremin-0.1.0.apk](https://github.com/iachimciucprojects-netizen/WristTheremin/releases/latest/download/WristTheremin-0.1.0.apk), turn on Wi-Fi debugging on the watch (Settings → Developer options) and run:
+
+```sh
+adb install -r WristTheremin-0.1.0.apk
+```
+
+No computer? Install it from your phone with an app such as Wear Installer or Bugjaeger.
 
 ## Build
 
