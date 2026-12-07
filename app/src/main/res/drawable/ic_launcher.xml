@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- black disc with the amber ring shared by all the apps; a sage sound wave with an amber note -->
+    <path android:fillColor="#FF000000" android:pathData="M24,0 A24,24 0 1 1 23.99,0 Z" />
+    <path android:strokeColor="#FFE8A54B" android:strokeWidth="3"
+        android:pathData="M24,3 A21,21 0 1 1 23.99,3 Z" />
+    <path android:strokeColor="#FF929C70" android:strokeWidth="2.6" android:strokeLineCap="round"
+        android:pathData="M9,26 C12,26 13,17 16,17 C19,17 20,33 23.5,33 C27,33 28,15 31.5,15 C35,15 36,26 39,26" />
+    <path android:fillColor="#FFE8A54B" android:pathData="M28.5,15 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0 Z" />
+</vector>
