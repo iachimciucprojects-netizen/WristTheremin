@@ -2,6 +2,10 @@
 
 **Play music by moving your arm.** WristTheremin turns a Wear OS watch into a theremin: raise your hand for a higher note, turn your wrist to play louder, and the crown picks a scale so every movement stays in tune. Sound comes out of the watch speaker.
 
+<p align="center">
+  <img src="assets/screens.png" width="900" alt="Silent with the hint, a low E4 with the hand down, a high A5 with the hand up, on a TicWatch Pro 5">
+</p>
+
 From the same family as [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes), [Air Move](https://github.com/iachimciucprojects-netizen/AirMove), [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy), [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy), [AgentBuddy](https://github.com/iachimciucprojects-netizen/AgentBuddy) and [WristDoom](https://github.com/iachimciucprojects-netizen/WristDoom). Works fully offline, no account, no phone app. Plain Kotlin, no libraries, about 40 KB.
 
 ## How to play
